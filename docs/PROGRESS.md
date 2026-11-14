@@ -394,4 +394,14 @@ Still open from the audit:
 5. WhatsApp number in Settings (public site contact buttons).
 6. Contact Radio Zitouna / Ministry of Religious Affairs for a Tunisian muallim recording.
 
+## Enhancement ideas (2026-11-14, in suggested order)
+
+1. **Competitions:** grade labels (ممتاز، حسن جدّاً…) + tie-break rule (e.g. higher حفظ first);
+   certificates and per-category prize list (top 3) for the ceremony; per-juror scores averaged
+   (spec Phase 2); faster candidate entry on competition day; upcoming / in progress / finished status.
+2. **Slice 8 — production hardening** (below): server + domain + HTTPS, nightly backups with tested
+   restore, uptime ping, PWA.
+3. **Audit leftovers:** error states on ~8 screens, a11y labels, teacher phone walkthrough.
+4. **Later (Phase 2):** parent portal, French UI, donations & members, other programs, WhatsApp.
+
 ## Next: Slice 8 — Production hardening
